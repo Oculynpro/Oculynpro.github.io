@@ -455,7 +455,7 @@ footer p{margin:14px 0 0;max-width:320px;line-height:1.7}
 <select name="s"><option>How many computers? (1–10)</option><option>11–50</option><option>51–200</option><option>200+</option></select>
 <textarea name="m" rows="3" placeholder="What do you want to control or track? (optional)"></textarea>
 <button class="btn" type="submit">Request Free Demo →</button>
-<div id="ok">Thank you! Your request has been sent. Our team will contact you soon.</div><div id="err">Sorry, the request could not be sent. Please try again, or write to info@pdfhai.live.</div>
+<div id="ok">Thank you! Your request has been sent. Our team will contact you soon.</div><div id="err">Sorry, the request could not be sent. Please try again, or write to editpdfhai@gmail.com.</div>
 <div class="note">🔐 Your details are safe. No spam.</div>
 </form></div></section>
 
@@ -486,7 +486,7 @@ footer p{margin:14px 0 0;max-width:320px;line-height:1.7}
 </div>
 <div>
 <h4>Contact us</h4>
-<a class="ci" href="mailto:info@pdfhai.live"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>info@pdfhai.live</a>
+<a class="ci" href="mailto:editpdfhai@gmail.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>editpdfhai@gmail.com</a>
 <a class="ci" href="tel:+917678164145"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+91-7678164145</a>
 <span class="ci"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Serving businesses across India</span>
 <a class="wa" href="https://wa.me/917678164145">💬 Chat on WhatsApp</a>
@@ -517,7 +517,7 @@ fetch(ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept
 .then(function(r){return r.json()})
 .then(function(j){if(String(j.success)==="true"){ok.style.display="block";f.reset()}else{throw new Error(j.message||"fail")}})
 .catch(function(e){console.error("Form error:",e);var m=String(e&&e.message||""),local=location.protocol==="file:";
-er.textContent=/activat/i.test(m)?"Almost done: please open the activation email sent to editpdfhai@gmail.com and click Activate Form, then submit again.":local?"This form works only on a live website, not when the file is opened from your computer. Please upload the site to your hosting and test again.":"Sorry, the request could not be sent. Please try again, or write to info@pdfhai.live.";
+er.textContent=/activat/i.test(m)?"Almost done: please open the activation email sent to editpdfhai@gmail.com and click Activate Form, then submit again.":local?"This form works only on a live website, not when the file is opened from your computer. Please upload the site to your hosting and test again.":"Sorry, the request could not be sent. Please try again, or write to editpdfhai@gmail.com.";
 er.style.display="block"})
 .then(function(){btn.disabled=false;btn.textContent=old});
 });
